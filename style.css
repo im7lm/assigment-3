@@ -1,0 +1,92 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url(background.jpg);
+  background-repeat: no-repeat;
+  background-size: 100%;
+  margin: 0;
+}
+
+.overlay {
+  background-color: rgba(0, 0, 0, 0.524);
+  height: 100vh;
+  overflow: hidden;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 20px 40px;
+  z-index: 1000;
+}
+
+header .nav-items {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 18px;
+}
+
+header .nav-items li a {
+  color: #fff;
+  font-size: 24px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+header .nav-items li a:hover {
+  color: orange;
+}
+
+header .logo {
+  color: orange;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.hero {
+  height: 100vh;
+  margin: 260px auto;
+  width: fit-content;
+  text-align: center;
+}
+
+.hero p.welcome {
+  text-transform: uppercase;
+  margin: 0;
+  margin-bottom: 50px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.hero h1 {
+  color: orange;
+  text-transform: uppercase;
+  font-weight: 900;
+  font-size: 38px;
+}
+
+.hero p.description {
+  text-transform: uppercase;
+  margin: 0;
+  margin-bottom: 50px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 30px;
+}
+
+.hero .button {
+  background-color: #fff;
+  padding: 15px 40px;
+  color: #1e1e1e;
+  border-radius: 40px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.hero .button:hover {
+  background-color: orange;
+}
